@@ -114,7 +114,7 @@ chọn (1-2): ''')
                 find_name = input("nhập tên cần tìm: ").strip().upper()
                 check = False
                 for i in cong_viec:
-                    if find_name in cong_viec:
+                    if find_name in i["id"].upper():
                         print(f"{i["id"]} | {i["ten_viec"]} | {i["ten_nv"]} | {i["ngay_dk"]} | {i["ngay_tt"]} | {i["chenh_lech"]} | {i["tien_do"]}")
                         print("-"*70) 
                         check = True
